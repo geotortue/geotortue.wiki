@@ -15,7 +15,7 @@
 * https://www.youtube.com/watch?v=wQugqdgJXsE
 * https://www.youtube.com/watch?v=yYyBs1U85iA
 * https://www.youtube.com/watch?v=CYz29Mwn8lw
-* https://www.youtube.com/watch?v=vICng0RYN4E
+* [Epicycloïde avec Géotortue (inspirée par Micmaths)](https://www.youtube.com/watch?v=vICng0RYN4E), [Julien Pavageau](https://www.youtube.com/@pavageau) sur YouTube
 * [Pyramide de Sierpinski - Programmation avec GéoTortue](http://maths4ever.blog4ever.com/pyramide-de-sierpinski-programmation-avec-geotortue) sur Math4Ever
 * [Quelques exemples de récursivité
 avec Géotortue et Python](www.apmep.fr/IMG/pdf/13-KentzelV_C.pdf), Jean-François Kentzel
