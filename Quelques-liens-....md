@@ -10,11 +10,10 @@
 * http://www.irem.univ-paris-diderot.fr/articles/stage_algo/
 * http://www.sudouest.fr/2015/04/21/pau-un-coding-gouter-pour-que-les-enfants-apprennent-a-coder-1899180-4725.php
 * http://www.letelegramme.fr/finistere/plonevez-porzay/ecole-le-recteur-prend-une-lecon-d-informatique-04-09-2015-10761465.php
-* http://scenari.irem.univ-mrs.fr/batchGen/Colloques%20IREM/tice2014/Fr%C3%A9d%C3%A9ric%20Clerc/htmlPopNG/co/sequence.html
-* https://www.youtube.com/watch?v=vICng0RYN4E
-* https://www.youtube.com/watch?v=wQugqdgJXsE
-* https://www.youtube.com/watch?v=yYyBs1U85iA
-* https://www.youtube.com/watch?v=CYz29Mwn8lw
+* [Géométrie(s) avec GéoTortue](https://scenari2.irem.univ-mrs.fr/batchGen/Colloques%20IREM/tice2014/Fr%C3%A9d%C3%A9ric%20Clerc/html/co/sequence.html), Frédéric Clrec, Colloque Inter-IREM, 2014
+* [Jeu de Pong avec Géotortue](https://www.youtube.com/watch?v=wQugqdgJXsE), [Julien Pavageau](https://www.youtube.com/@pavageau) sur YouTube
+* [Tortue sur commande](https://www.youtube.com/watch?v=yYyBs1U85iA), [Fireteck](https://www.youtube.com/@fireteck7295) sur YouTube
+* [Courbe du dragon réalisée avec geotortue](https://www.youtube.com/watch?v=CYz29Mwn8lw), [Julien Pavageau](https://www.youtube.com/@pavageau) sur YouTube
 * [Epicycloïde avec Géotortue (inspirée par Micmaths)](https://www.youtube.com/watch?v=vICng0RYN4E), [Julien Pavageau](https://www.youtube.com/@pavageau) sur YouTube
 * [Pyramide de Sierpinski - Programmation avec GéoTortue](http://maths4ever.blog4ever.com/pyramide-de-sierpinski-programmation-avec-geotortue) sur Math4Ever
 * [Quelques exemples de récursivité
