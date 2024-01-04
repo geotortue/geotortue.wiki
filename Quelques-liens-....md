@@ -17,4 +17,6 @@
 * https://www.youtube.com/watch?v=CYz29Mwn8lw
 * https://www.youtube.com/watch?v=vICng0RYN4E
 * http://maths4ever.blog4ever.com/pyramide-de-sierpinski-programmation-avec-geotortue
-* www.apmep.fr/IMG/pdf/13-KentzelV_C.pdf
+* [Quelques exemples de récursivité
+avec Géotortue et Python
+Jean-François Kentzel](www.apmep.fr/IMG/pdf/13-KentzelV_C.pdf)
