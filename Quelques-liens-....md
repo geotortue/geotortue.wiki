@@ -9,9 +9,8 @@
 * [Découvrir GéoTortue](www.maths-et-tiques.fr/telech/TortueLycee.pdf), Yvan Monka – Académie de Strasbourg, sur *m@ths et tiques*
 * [GéoTortue - Présentation](https://www.pedagogie.ac-aix-marseille.fr/jcms/c_305927/fr/geotortue), Académie d'Aix - Marseille, 2013
 * [GéoTortue - Présentation](http://www.icem-pedagogie-freinet.org/geotortue), ICEM - Pédagogie Freinet, 2011
-* https://www.ac-paris.fr/portail/jcms/p1_1009199/geometrie-et-programmation-au-college-avec-geotortue **TODO lien à vérifier**
-* http://www.cafepedagogique.net/lexpresso/Pages/2015/06/09062015Article635694304860718008.aspx **TODO lien à vérifier**
-* http://www.acamus.net/index.php?option=com_content&view=article&id=516:fractales-avec-geotortue&catid=41&Itemid=219 **TODO lien à vérifier**
+* [Arts et mathématiques... avec GeoTortue ](http://www.cafepedagogique.net/lexpresso/Pages/2015/06/09062015Article635694304860718008.aspx), 2015
+* [Fractales avec GéoTortue](https://acamus.net/index.php?option=com_content&view=article&id=516:fractales-avec-geotortue&catid=58:algorithmique&Itemid=317), M. Pavageau, 2016
 * [Géotortue : expérimentation en 5ème et pistes à explorer](http://revue.sesamath.net/spip.php?article791), [Julien Pavageau](http://revue.sesamath.net/spip.php?page=auteur&id_auteur=393&lang=fr), 9 décembre 2015
 * [Géométrie(s) avec GéoTortue](https://scenari2.irem.univ-mrs.fr/batchGen/Colloques%20IREM/tice2014/Fr%C3%A9d%C3%A9ric%20Clerc/html/co/sequence.html), Frédéric Clrec, Colloque Inter-IREM, 2014
 * [Jeu de Pong avec Géotortue](https://www.youtube.com/watch?v=wQugqdgJXsE), [Julien Pavageau](https://www.youtube.com/@pavageau) sur YouTube
