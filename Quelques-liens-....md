@@ -7,9 +7,8 @@
 # Exemples
 
 * [Découvrir GéoTortue](www.maths-et-tiques.fr/telech/TortueLycee.pdf), Yvan Monka – Académie de Strasbourg, sur *m@ths et tiques*
-* https://www.pedagogie.ac-aix-marseille.fr/jcms/c_305927/fr/geotortue **TODO lien à vérifier**
-* https://www.pedagogie.ac-aix-marseille.fr/jcms/c_305927/fr/geotortue **TODO lien à vérifier**
-* http://www.icem-pedagogie-freinet.org/geotortue **TODO lien à vérifier**
+* [GéoTortue - Présentation](https://www.pedagogie.ac-aix-marseille.fr/jcms/c_305927/fr/geotortue), Académie d'Aix - Marseille, 2013
+* [GéoTortue - Présentation](http://www.icem-pedagogie-freinet.org/geotortue), ICEM - Pédagogie Freinet, 2011
 * https://www.ac-paris.fr/portail/jcms/p1_1009199/geometrie-et-programmation-au-college-avec-geotortue **TODO lien à vérifier**
 * http://www.cafepedagogique.net/lexpresso/Pages/2015/06/09062015Article635694304860718008.aspx **TODO lien à vérifier**
 * http://www.acamus.net/index.php?option=com_content&view=article&id=516:fractales-avec-geotortue&catid=41&Itemid=219 **TODO lien à vérifier**
